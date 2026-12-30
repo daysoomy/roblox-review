@@ -1,0 +1,12 @@
+# Lingkungan notebook eksperimen revisi (terpisah dari requirements.txt aplikasi final)
+scikit-learn==1.8.0
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+Sastrawi==1.0.1
+langdetect==1.0.9
+matplotlib
+joblib
+threadpoolctl
+ipykernel
+nbformat

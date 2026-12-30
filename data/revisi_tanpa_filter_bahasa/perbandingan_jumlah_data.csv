@@ -1,0 +1,7 @@
+Tahap,Awal,Tanpa filter
+Data awal,20000,20000
+Deduplikasi,9936,9936
+Minimal 3 kata,9210,9210
+Filter bahasa,8820,9210
+Setelah preprocessing,7364,7685
+Dokumen berfitur,7360,7681

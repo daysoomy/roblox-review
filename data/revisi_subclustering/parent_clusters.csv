@@ -1,0 +1,4 @@
+skenario,k_global,jumlah_dokumen_berfitur,cluster_terbesar,jumlah_parent,persen_parent
+A_filter_k6,6,7360,5,2884,39.18478260869565
+B_tanpa_filter_k6,6,7681,5,3082,40.12498372607733
+C_tanpa_filter_k7,7,7681,1,2898,37.72946230959511
