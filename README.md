@@ -223,5 +223,3 @@ Script training memeriksa bahwa label global, hierarki final, dan inferensi coco
 Contoh prediksi: `I lost my avatar items, please refund my Robux` → C0; `aku suka banget main roblox sama teman` → C5.0; `x` → tidak teralokasi karena token kurang.
 
 Fitur TF-IDF global 9.248, lokal 4.587. Uji konsistensi pada data latihan bukan akurasi data baru. Pengujian environment dan aplikasi dilakukan di Linux dan ketersediaan wheel Windows diverifikasi; eksekusi Windows, tampilan visual di perangkat, dan pengunggahan CSV melalui browser belum diuji langsung.
-
-Laporan penelitian awal belum diubah oleh pembaruan dashboard ini.
